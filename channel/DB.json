@@ -1,13 +1,1 @@
-{
-  "msg": "操作成功",
-  "envelope": {
-    "format": 1,
-    "encryption": "A128GCM",
-    "signatureAlgorithm": "Ed25519",
-    "keyId": "prod-2026-01",
-    "nonce": "jig/r1nrUTZhSGVW",
-    "ciphertext": "0vIF+RqEQmlkVRU898QHFUpj4bX+7SpfjHscUfwgLU+DXJWP3Tcj6FoPh+VH46DS6jEG6/iyInQr7ydPPxvzSDTEpM1wPfede/avtp60LY/xwWCK5/S4Ykoi4fpp9CrdeGJQCqcDn3/0l3LqTS86wX+EM7eudhREjsM946zwu4KdEs8CzoCPXvBcTPGeKKm8j4nktjYSAsbCkEAqwO36jmc07jZnjqnm+Qo=",
-    "signature": "Bx2JOT5vSvh3l0Xd0NRW2lpEOioRG5gNq5q3wiaasiL39D8aardXzsPiD8buRjxsSVxbxCTvA2EDm/8s76AkBw=="
-  },
-  "code": 200
-}
+{msg=操作成功, envelope=Envelope[format=1, encryption=A128GCM, signatureAlgorithm=Ed25519, keyId=prod-2026-01, nonce=z2/6cpbcfr80wQzR, ciphertext=YIa1RrQO3VM+iFWh/vj9ky6sQ7eaRn7bvDRX48f4tdp0WVkMao1rNn8DQwn4gz4wvfHhCt1fxW4gJpXV81E0zVR8w60dc3U81uMY1vP4ECiX9WIwheHmMJMF/5mOY97cyRYZ0yruB409Iq/Z+eDNfImhXiwyl5+AeW26Blfu0zoeist7hJnSdX3rEAKIZiIJGB/NLNOXxOK888FAFdYFEBNUrEAb/Je6N3zD3WWNHs5nX/t6n+I=, signature=Swv8E15uSLg/mwottnQylMhUY8XzucUrorofZmv2KQsJX+FPejLJAhRob1w2xVk7MMpWcR1rWSgjNOxwv0YEAg==], code=200}
